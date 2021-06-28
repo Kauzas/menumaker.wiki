@@ -6,7 +6,7 @@ If you have any ideas to extend my library do not forget to tell me.
 
 ## Summary
 - [Install the library](https://github.com/Kauzas/menumaker/wiki/Install-the-library)
-- [Setup the library for you plugin](https://github.com/Kauzas/menumaker/wiki/Setup-the-library-for-you-plugin)
+- [Setup the library for your plugin](https://github.com/Kauzas/menumaker/wiki/Setup-the-library-for-you-plugin)
 - [WIP] Create a basic GUI (using [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java) class)
 - [WIP] Add pagination to your GUI (using [Pagination system](https://github.com/Kauzas/menumaker/tree/main/src/main/java/be/kauzas/menumaker/pagination))
 - [WIP] Create a GUI with multiple menus (using [Backable](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Backable.java) option)
