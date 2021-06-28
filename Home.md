@@ -12,3 +12,4 @@ If you have any ideas to extend my library do not forget to tell me.
 - [WIP] Create a GUI with multiple menus (using [Backable](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Backable.java) option)
 - [WIP] Make your GUI private (using [Restricted](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Restricted.java) option)
 - [WIP] Add items to your GUI easily (using [Action system](https://github.com/Kauzas/menumaker/tree/main/src/main/java/be/kauzas/menumaker/action))
+- [WIP] Use custom events
