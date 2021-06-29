@@ -1,5 +1,3 @@
-# Setup the library
-
 To make the MenuMaker library work you will have to setup the event handling in your own plugin and create a menu registerer to make it work. To do this you just have to create a [MenuRegisterer](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/MenuRegisterer.java) instance or create your own using [Registerer](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/Registerer.java) generic interface with AbstractMenu generic type. Finally you will have to register the [MenuMakerListener](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/listeners/MenuMakerListener.java) event listener in your plugin.
 
 ### Instantiating the registerer
