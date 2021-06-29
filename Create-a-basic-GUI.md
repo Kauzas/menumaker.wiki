@@ -58,6 +58,8 @@ public class ServerMenu extends AbstractMenu {
 }
 ```
 
+### Registering and showing the menu
+
 You have now created a simple GUI menu. All you have to do is to register it and display it to a player. Let's register the menu to the [MenuRegisterer](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/MenuRegisterer.java) created in your main class.
 
 ```java
