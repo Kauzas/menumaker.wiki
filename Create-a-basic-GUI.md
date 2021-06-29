@@ -31,6 +31,8 @@ public class ServerMenu extends AbstractMenu {
 
 This constructor ask for a menu identifier which must be unique and static. Otherwise, the menu cannot be saved. It also asks for the menu title and size.
 
+#### Override abstract methods
+
 As AbstractMenu is an abstract class, it has methods that must be implemented. So, we are now going to implement the setContent and onClick methods that will allow us to put content in our menu and to bind a behavior to it. In the exemple I will use an ItemBuilder class, feel free to create items as you want.
 
 ```java
