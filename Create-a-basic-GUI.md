@@ -1,5 +1,3 @@
-# Create a basic GUI
-
 MenuMaker can make both simple and complex menus. Here I will show you how to create the simplest of menus and thus teach you the basics of the library. In this tutorial i will create a main server menu to show you how to use it.
 
 - [Creating a new menu](#creating-a-new-menu)
