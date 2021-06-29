@@ -2,6 +2,9 @@
 
 MenuMaker can make both simple and complex menus. Here I will show you how to create the simplest of menus and thus teach you the basics of the library. In this tutorial i will create a main server menu to show you how to use it.
 
+- [Creating a new menu](#creating-a-new-menu)
+- [Registering and showing the menu](#registering-and-showing-the-menu)
+
 ### Creating a new menu
 
 First, all menus must inherit in some way from the [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java) class. So, lets create a class that extends [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java).
