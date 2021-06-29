@@ -13,6 +13,8 @@ public class ServerMenu extends AbstractMenu {
 }
 ```
 
+#### Add a constructor to our menu class
+
 After creating your class, you will have to choose a constructor. [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java) has two different ones. The first one allow you to choose the size of the menu and the second one offers you the possibility to choose the type of menu.
 
 So, lets override a constructor.
