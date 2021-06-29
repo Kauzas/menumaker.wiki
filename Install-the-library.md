@@ -1,5 +1,3 @@
-# Install the library
-
 Library can be installed with maven, gradle or with the compiled .jar file.
 
 * [Using Maven](#using-maven)
