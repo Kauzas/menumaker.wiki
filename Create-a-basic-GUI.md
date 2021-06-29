@@ -4,7 +4,7 @@ MenuMaker can make both simple and complex menus. Here I will show you how to cr
 
 ### Creating a new menu
 
-First, all menus must inherit in some way from the [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java)class. So, lets create a class that extends [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java).
+First, all menus must inherit in some way from the [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java) class. So, lets create a class that extends [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java).
 
 ```java
 public class ServerMenu extends AbstractMenu {
