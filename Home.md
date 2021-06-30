@@ -10,6 +10,6 @@ If you have any ideas to extend my library do not forget to tell me.
 - [Create a basic GUI](https://github.com/Kauzas/menumaker/wiki/Create-a-basic-GUI) (using [AbstractMenu](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/AbstractMenu.java) class)
 - [Add pagination to your GUI](https://github.com/Kauzas/menumaker/wiki/Add-pagination-to-your-GUI) (using [Pagination system](https://github.com/Kauzas/menumaker/tree/main/src/main/java/be/kauzas/menumaker/pagination))
 - [Create a GUI with multiple menus](https://github.com/Kauzas/menumaker/wiki/Create-a-GUI-with-multiple-menus) (using [Backable](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Backable.java) option)
-- [WIP] Make your GUI private (using [Restricted](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Restricted.java) option)
+- [Make your GUI private](https://github.com/Kauzas/menumaker/wiki/Make-your-GUI-private) (using [Restricted](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Restricted.java) option)
 - [WIP] Add items to your GUI easily (using [Action system](https://github.com/Kauzas/menumaker/tree/main/src/main/java/be/kauzas/menumaker/action))
 - [WIP] Use custom events
