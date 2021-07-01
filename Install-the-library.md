@@ -2,7 +2,7 @@ Library can be installed with maven, gradle or with the compiled .jar file.
 
 * [Using Maven](#using-maven)
 * [Using Gradle](#using-gradle)
-* [Using .jar](#using-.jar)
+* [Using .jar](#using-jar)
 * [Downloading javadoc](#downloading-javadoc)
 
 ### Using Maven
@@ -32,7 +32,7 @@ Finally add the dependency.
 </dependencies>
 ```
 
-As the library is not a plugin, you will have to build your plugin jar with the dependency. Here is an example of how i do it with maven.
+If you do not want to use the library as a plugin, you will have to build your plugin jar with the dependency. Here is an example of how i do it with maven.
 
 ```xml
 <plugin>
@@ -91,16 +91,16 @@ dependencies {
 }
 ```
 
-As the library is not a plugin, you will have to build your plugin jar with the dependency. Maybe you can use the [Gradle shadow plugin](https://github.com/johnrengelman/shadow).
+If you do not want to use the library as a plugin, you will have to build your plugin jar with the dependency. Maybe you can use the [Gradle shadow plugin](https://github.com/johnrengelman/shadow).
 
-### Using .jar
+### Using jar
 
 You can find jar files [here](https://github.com/Kauzas/menumaker/releases).
 
 - Intellij documentation: [Click here](https://www.jetbrains.com/help/idea/library.html#define-library)
 - Eclipse documentation: [Click here](https://stackoverflow.com/questions/2824515/how-to-add-external-library-properly-in-eclipse)
 
-You will have to find a way to build your plugin with the library in it or add the source code to your plugin.
+As you a probably not using Maven or Gradle, you can use the library as a plugin to make yours work.
 
 ### Downloading javadoc
 You can find javadoc jar files [here](https://github.com/Kauzas/menumaker/releases) and add it to your IDE.
