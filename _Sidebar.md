@@ -4,7 +4,7 @@
 - [Add pagination to your GUI](https://github.com/Kauzas/menumaker/wiki/Add-pagination-to-your-GUI)
 - [Create a GUI with multiple menus](https://github.com/Kauzas/menumaker/wiki/Create-a-GUI-with-multiple-menus)
 - [Make your GUI private](https://github.com/Kauzas/menumaker/wiki/Make-your-GUI-private)
-- [WIP] Add items to your GUI easily
+- [Add items to your GUI easily](https://github.com/Kauzas/menumaker/wiki/Add-items-to-your-GUI-easily)
 - [WIP] Use custom events
     - [WIP] MenuOpenEvent
     - [WIP] MenuPageChangeEvent
