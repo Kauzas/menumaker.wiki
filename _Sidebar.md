@@ -1,3 +1,4 @@
+- [Home](https://github.com/Kauzas/menumaker/wiki/)
 - [Install the library](https://github.com/Kauzas/menumaker/wiki/Install-the-library)
 - [Setup the library for your plugin](https://github.com/Kauzas/menumaker/wiki/Setup-the-library-for-your-plugin)
 - [Create a basic GUI](https://github.com/Kauzas/menumaker/wiki/Create-a-basic-GUI)
