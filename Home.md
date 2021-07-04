@@ -13,9 +13,4 @@ If you have any ideas to extend my library do not forget to tell me.
 - [Make your GUI private](https://github.com/Kauzas/menumaker/wiki/Make-your-GUI-private) (using [Restricted](https://github.com/Kauzas/menumaker/blob/main/src/main/java/be/kauzas/menumaker/options/Restricted.java) option)
 - [Add items to your GUI easily](https://github.com/Kauzas/menumaker/wiki/Add-items-to-your-GUI-easily) (using [Action system](https://github.com/Kauzas/menumaker/tree/main/src/main/java/be/kauzas/menumaker/action))
 - [WIP] Use custom events
-    - [WIP] MenuOpenEvent
-    - [WIP] MenuPageChangeEvent
-    - [WIP] MenuPermissionDeniedEvent
-    - [WIP] MenuClickEvent
-    - [WIP] MenuBackEvent
 - [WIP] Deny click in player's inventory while menu is opened
