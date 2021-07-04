@@ -5,5 +5,5 @@
 - [Create a GUI with multiple menus](https://github.com/Kauzas/menumaker/wiki/Create-a-GUI-with-multiple-menus)
 - [Make your GUI private](https://github.com/Kauzas/menumaker/wiki/Make-your-GUI-private)
 - [Add items to your GUI easily](https://github.com/Kauzas/menumaker/wiki/Add-items-to-your-GUI-easily)
-- [WIP] Use custom events
+- [Use custom events](https://github.com/Kauzas/menumaker/wiki/Use-custom-events)
 - [WIP] Deny click in player's inventory while menu is opened
